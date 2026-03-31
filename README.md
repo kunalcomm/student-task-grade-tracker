@@ -169,8 +169,8 @@ java -jar target/student-tracker-1.0.0.jar
 
 ## Author
 
-**[Your Name]**
-Registration No: [Your Reg No]
+**KUNAL KUMAR MISHRA**
+Registration No: 24BAI10443
 Course: Programming in Java
 Institution: VIT
 
