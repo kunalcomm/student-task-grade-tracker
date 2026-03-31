@@ -1,0 +1,75 @@
+/* Student Task & Grade Tracker — Global Styles */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #2c3e6b;
+}
+
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-text-fill: #aac4ff;
+    -fx-padding: 10 18;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #f4f6fb;
+    -fx-text-fill: #2c3e6b;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.table-view {
+    -fx-background-radius: 10;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: #eef2fb;
+    -fx-text-fill: #2c3e6b;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #dce8ff;
+    -fx-text-fill: #2c3e6b;
+}
+
+.list-view {
+    -fx-background-radius: 10;
+    -fx-border-color: transparent;
+}
+
+.list-cell:selected {
+    -fx-background-color: #dce8ff;
+}
+
+.text-field, .combo-box, .date-picker {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #ddd;
+    -fx-padding: 6 10;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #3d8af7;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 6;
+}
